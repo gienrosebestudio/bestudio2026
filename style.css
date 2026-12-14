@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e2e8f0;
+    background-color: #070913;
+
+    background-image: 
+        radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
+        radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
+        radial-gradient(circle at 20% 25%, rgba(124, 58, 237, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(6, 182, 212, 0.22) 0%, transparent 45%),
+        linear-gradient(135deg, #050711 0%, #0f172a 50%, #1e1b4b 100%);
+    background-size: 550px 550px, 350px 350px, 100% 100%, 100% 100%, 100% 100%;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;}
+
+header {
+    background: rgba(11, 15, 29, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.35);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.6);}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #38bdf8, #c084fc, #f472b6);
+    -webkit-backgroundclip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.4rem;}
+
+header p.subtitle {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 0.45rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;}
+
+nav a:hover,
+nav a.active {
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #ffffff;
+    border-color: #c084fc;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+    transform: translateY(-2px);}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1150px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;}
+
+.intro-box {
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);}
+
+.intro-box h2 {
+    color: #38bdf8;
+    font-size: 1.6rem;
+    margin-bottom: 0.75rem;}
+
+.intro-box p {
+    color: #cbd5e1;
+    max-width: 750px;
+    margin: 0 auto;}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;}
+
+.exercise-card {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    border-radius: 14px;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;}
+
+.exercise-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.25);}
+
+.exercise-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: rgba(139, 92, 246, 0.2);
+    color: #c084fc;
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.25rem 0.7rem;
+    border-radius: 12px;
+    margin-bottom: 0.9rem;}
+
+.exercise-card h3 {
+    color: #f8fafc;
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;}
+
+.exercise-card p {
+    color: #94a3b8;
+    font-size: 0.92rem;
+    margin-bottom: 1.4rem;}
+
+.btn-launch {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #0284c7, #7c3aed);
+    color: #ffffff;
+    font-weight: 600;
+    padding: 0.65rem 1.2rem;
+    border-radius: 8px;
+    transition: opacity 0.3s ease, box-shadow 0.3s ease;}
+
+.btn-launch:hover {
+    opacity: 0.95;
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.6);}
+
+.exercise-container {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(139, 92, 246, 0.35);
+    border-radius: 16px;
+    padding: 2.2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);}
+
+.exercise-header {
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;}
+
+.exercise-header h2 {
+    color: #c084fc;
+    font-size: 1.75rem;}
+
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid #38bdf8;
+    padding: 0.5rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;}
+
+.btn-back:hover {
+    background: #38bdf8;
+    color: #070913;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.6);}
+
+.exercise-output {
+    background: rgba(7, 9, 19, 0.6);
+    border: 1px dashed rgba(148, 163, 184, 0.3);
+    border-radius: 12px;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);}
+
+footer {
+    background: rgba(11, 15, 29, 0.9);
+    border-top: 1px solid rgba(139, 92, 246, 0.3);
+    text-align: center;
+    padding: 1.4rem;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-top: auto;}
+
+@media (max-width: 768px) {
+    header {
+        padding: 1.2rem 1rem;}
+
+    header h1 {
+        font-size: 1.65rem;}
+
+    nav ul {
+        gap: 0.45rem;}
+
+    nav a {
+        font-size: 0.82rem;
+        padding: 0.4rem 0.75rem;}
+
+    main {
+        margin: 1.5rem auto;}
+
+    .intro-box,
+    .exercise-container {
+        padding: 1.4rem;}
+
+    .exercise-header h2 {
+        font-size: 1.4rem;}
+}

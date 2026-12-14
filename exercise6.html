@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Application for Electrical Permit</title>
+</head>
+<body>
+
+<div class="top-nav">
+    <a href="index.html" class="btn-back">← Back to Homepage</a>
+</div>
+
+    <form>
+        <p align="center">
+            Republic of the Philippines<br>
+            <b>OFFICE OF THE CITY ENGINEER</b><br>
+            Calbayog City<br>
+            AREA CODE 08-90
+        </p>
+
+        <br>
+
+        <table width="100%">
+            <tr>
+                <td width="50%">
+                    APPLICATION NO.:<br>
+                    <table border="1" width="80%" height="30">
+                        <tr><td><input type="text" name="application_no" size="20"></td></tr>
+                    </table>
+                </td>
+                <td width="50%" align="right">
+                    DATE OF APPLICATION:<br>
+                    <table border="1" width="80%" height="30" align="right">
+                        <tr><td><input type="date" name="date_of_application"></td></tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+
+        <p align="center">
+            <br>
+            <b>APPLICATION FOR ELECTRICAL PERMIT</b><br>
+            (To be Acomplished by the Office Concerned)
+        </p>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="5"><b>Box 1 (TO BE ACCOMPLISHED BY DULY QUALIFIED PRACTITIONER)</b></td>
+            </tr>
+            <tr>
+                <td width="25%">NAME OF OWNER/APPLICANT:</td>
+                <td><input type="text" name="last_name" placeholder="LAST NAME" size="15"></td>
+                <td><input type="text" name="first_name" placeholder="FIRST NAME " size="15"></td>
+                <td><input type="text" name="middle_name" placeholder="MIDDLE NAME" size="15"></td>
+                <td><input type="text" name="tin" placeholder="TIN" size="10"></td>
+            </tr>
+            <tr>
+                <td width="25%">ADDRESS:</td>
+                <td><input type="text" name="owner_street" placeholder="NO STREET" size="15"></td>
+                <td><input type="text" name="owner_barangay" placeholder="BARANGAY" size="15"></td>
+                <td><input type="text" name="owner_city" placeholder="CITY/MUNICIPALITY" size="15"></td>
+                <td><input type="text" name="owner_telefax" placeholder="TELEFAX NO." size="12"></td>
+            </tr>
+            <tr>
+                <td width="25%">LOCATION OF INSTALLATION:</td>
+                <td><input type="text" name="inst_street" placeholder="NO STREET" size="15"></td>
+                <td><input type="text" name="inst_barangay" placeholder="BARANGAY" size="15"></td>
+                <td><input type="text" name="inst_city" placeholder="CITY/MUNICIPALITY" size="15"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td width="33%">
+                    SCOPE OF WORK<br>
+                    <input type="checkbox" name="scope" value="new_installation"> NEW INSTALLATION<br>
+                    <input type="checkbox" name="scope" value="annual_inspection"> ANNUAL INSPECTION
+                </td>
+                <td width="34%">
+                    <input type="checkbox" name="scope" value="additional"> ADDITIONAL OF<br>
+                    <input type="checkbox" name="scope" value="repair"> REPAIR OF<br>
+                    <input type="checkbox" name="scope" value="removal"> REMOVAL OF
+                </td>
+                <td width="33%">
+                    <input type="checkbox" name="scope" value="other"> OTHER (SPECIFY)<br>
+                    <input type="text" name="other_scope_1" size="25"><br>
+                    <input type="text" name="other_scope_2" size="25"><br>
+                    <input type="text" name="other_scope_3" size="25">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3">
+                    TYPE OF OCCUPANCY OR USE<br>
+                    <table width="100%">
+                        <tr>
+                            <td width="33%">
+                                <input type="checkbox" name="occupancy" value="A"> A. RESIDENTIAL DWELLING<br><br>
+                                <input type="checkbox" name="occupancy" value="B"> B. RES. HOTEL APARTMENT<br>
+                                <input type="checkbox" name="occupancy" value="C"> C. EDUCATION & RECREATION<br>
+                                <input type="checkbox" name="occupancy" value="D"> D. INSTITUTIONAL
+                            </td>
+                            <td width="33%">
+                                <input type="checkbox" name="occupancy" value="E"> E. BUSINESS & MERCHANTILE<br><br>
+                                <input type="checkbox" name="occupancy" value="F"> F. INDUSTRIAL<br>
+                                <input type="checkbox" name="occupancy" value="G"> G. STORAGE & HAZARDOUS<br>
+                                <input type="checkbox" name="occupancy" value="H"> H. ASSEMBLY OTHER THAN GROUP
+                            </td>
+                            <td width="34%">
+                                <input type="checkbox" name="occupancy" value="I"> I. ASSEMBLY OCCUPANT LOAD 1000 OR MORE<br>
+                                <input type="checkbox" name="occupancy" value="J"> J. ACCESORY<br>
+                                <input type="checkbox" name="occupancy" value="K"> K. OTHERS (SPECIFY)<br>
+                                <input type="text" name="other_occupancy" size="25">
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3">
+                    NUMBER OF OUTLETS<br>
+                    <table width="100%">
+                        <tr>
+                            <td width="25%">
+                                <input type="number" name="light" min="0" size="4" style="width: 50px;"> LIGHT<br>
+                                <input type="number" name="convenience" min="0" size="4" style="width: 50px;"> CONVENIENCE/RECEPTACLE<br>
+                                <input type="number" name="spo_aircon" min="0" size="4" style="width: 50px;"> SPO/AIRCON
+                            </td>
+                            <td width="25%">
+                                <input type="number" name="spo_cooking" min="0" size="4" style="width: 50px;"> SPO/COOKING UNIT<br>
+                                <input type="number" name="spo_heater" min="0" size="4" style="width: 50px;"> SPO/WATER HEATER<br>
+                                <input type="number" name="spo_pump" min="0" size="4" style="width: 50px;"> SPO/WATER PUMP
+                            </td>
+                            <td width="25%">
+                                <input type="number" name="toggle_switch" min="0" size="4" style="width: 50px;"> TOGGLE SWITCH<br>
+                                <input type="number" name="bell_buzzer" min="0" size="4" style="width: 50px;"> BELL/BUZZER<br>
+                                <input type="number" name="push_button" min="0" size="4" style="width: 50px;"> PUSH BUTTON
+                            </td>
+                            <td width="25%">
+                                <input type="number" name="fa_detector" min="0" size="4" style="width: 50px;"> FA DETECTOR<br>
+                                <input type="number" name="other_outlets" min="0" size="4" style="width: 50px;"> OTHER
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="3"><b>Box 2 (PROFESSIONAL ELECTRICAL ENGINEER WHO SIGNED AND SEALED PLANS & SPECIFICATIONS)</b></td>
+            </tr>
+            <tr>
+                <td width="50%">NAME: <input type="text" name="box2_name" size="40"></td>
+                <td width="25%">PRC REG. NO.: <input type="text" name="box2_prc" size="12"></td>
+                <td width="25%">VALIDITY: <input type="date" name="box2_validity"></td>
+            </tr>
+            <tr>
+                <td>ADDRESS: <input type="text" name="box2_address" size="40"></td>
+                <td colspan="2">TELEFAX NO.: <input type="text" name="box2_telefax" size="15"></td>
+            </tr>
+            <tr>
+                <td>PTR NO.: <input type="text" name="box2_ptr" size="15"></td>
+                <td>DATE ISSUED: <input type="date" name="box2_date_issued"></td>
+                <td>PLACE ISSUED: <input type="text" name="box2_place_issued" size="15"></td>
+            </tr>
+            <tr>
+                <td>SIGNATURE: <input type="text" name="box2_signature" size="20"></td>
+                <td>DATE SIGNED: <input type="date" name="box2_date_signed"></td>
+                <td>TIN: <input type="text" name="box2_tin" size="15"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="2"><b>Box 3 (ELECTRICAL CONTRACTOR, 200 AMP/REMAIN AND ABOVE)</b></td>
+            </tr>
+            <tr>
+                <td width="60%">NAME: <input type="text" name="box3_name" size="45"></td>
+                <td width="40%">PBAC LIC. NO. (SPECIAL ELECTRIC): <input type="text" name="box3_pbac" size="12"></td>
+            </tr>
+            <tr>
+                <td colspan="2">VALIDITY: <input type="date" name="box3_validity"></td>
+            </tr>
+            <tr>
+                <td colspan="2">ADDRESS: <input type="text" name="box3_address" size="45"> | TELEFAX NO.: <input type="text" name="box3_telefax" size="15"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="3">
+                    <b>Box 4 (PERSON IN-CHARGE OF INSTALLATION)</b><br>
+                    <p align="center">
+                        <input type="radio" name="box4_role" value="PEE"> PEE 
+                        <input type="radio" name="box4_role" value="REE"> REE 
+                        <input type="radio" name="box4_role" value="RME"> RME (Not Exceeding 600 volts & 500 KVA)
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="50%">NAME: <input type="text" name="box4_name" size="40"></td>
+                <td width="25%">PRC REG. NO.: <input type="text" name="box4_prc" size="12"></td>
+                <td width="25%">VALIDITY: <input type="date" name="box4_validity"></td>
+            </tr>
+            <tr>
+                <td>ADDRESS: <input type="text" name="box4_address" size="40"></td>
+                <td colspan="2">TELEFAX NO.: <input type="text" name="box4_telefax" size="15"></td>
+            </tr>
+            <tr>
+                <td>PTR NO.: <input type="text" name="box4_ptr" size="15"></td>
+                <td>DATE ISSUED: <input type="date" name="box4_date_issued"></td>
+                <td>PLACE ISSUED: <input type="text" name="box4_place_issued" size="15"></td>
+            </tr>
+            <tr>
+                <td>SIGNATURE: <input type="text" name="box4_signature" size="20"></td>
+                <td>DATE SIGNED: <input type="date" name="box4_date_signed"></td>
+                <td>TIN: <input type="text" name="box4_tin" size="15"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="4"><b>Box 5 (OWNER/AUHTORIZED REPRESENTATIVE)</b></td>
+            </tr>
+            <tr>
+                <td width="30%" align="center">NAME<br><input type="text" name="box5_name" size="25"></td>
+                <td width="30%" align="center">SIGNATURE<br><input type="text" name="box5_signature" size="25"></td>
+                <td width="20%" align="center">TIN<br><input type="text" name="box5_tin" size="15"></td>
+                <td width="20%">
+                    CTC NO.: <input type="text" name="box5_ctc" size="12"><br>
+                    DATE ISSUED: <input type="date" name="box5_date_issued"><br>
+                    PLACE ISSUED: <input type="text" name="box5_place_issued" size="12">
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table border="1" width="100%" cellspacing="0" cellpadding="4">
+            <tr>
+                <td colspan="2"><b>Box 6 (TO BE RECEIVED BY THE RECEIVING/RECORDING SECTION)</b></td>
+            </tr>
+            <tr>
+                <td width="50%">
+                    ELECTRICAL PLANS & SPECS (SETS): <input type="number" name="sets_count" min="0" style="width: 50px;">
+                    <br><br><br><br>
+                </td>
+                <td width="50%">
+                    RECEIVED BY:<br><br><br>
+                    <p align="center">
+                        <input type="text" name="received_by" size="40"><br>
+                        SIGNATURE OVER PRINTED NAME
+                    </p>
+                    <br>
+                    DATE RECEIVED: <input type="date" name="date_received">
+                </td>
+            </tr>
+        </table>
+        
+        <br>
+        <p align="center">
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Clear Form">
+        </p>
+    </form>
+
+</body>
+</html>
